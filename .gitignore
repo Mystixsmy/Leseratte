@@ -1,0 +1,28 @@
+# Lokale Pfade & IDE
+local.properties
+.idea/
+*.iml
+.gradle/
+.kotlin/
+.cxx/
+
+# Build-Ordner & generierte APKs
+build/
+app/build/
+*.apk
+*.aab
+
+# Signaturschlüssel & Geheimnisse (NIEMALS hochladen!)
+*.jks
+*.keystore
+keystore.properties
+
+# Große Rohdaten für das Wörterbuch-Skript
+scripts/raw_dicts/
+scripts/__pycache__/
+__pycache__/
+*.pyc
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
